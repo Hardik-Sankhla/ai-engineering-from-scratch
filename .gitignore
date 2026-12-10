@@ -35,6 +35,12 @@ Cargo.lock
 *.pem
 *.key
 
+# Local Python/uv config (per-developer)
+.python-version
+pyproject.toml
+uv.lock
+src/
+
 .DS_Store
 Thumbs.db
 *.swp
